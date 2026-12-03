@@ -659,7 +659,7 @@ proxies:
   skip-cert-verify: true
   udp: true
 proxy-groups:
-- name: 🚀 节点选择
+- name: 🚀 节点选择（套餐有效期2027-02-23）
   type: select
   proxies:
   - ♻️ 自动选择
@@ -867,4 +867,4 @@ rules:
 - DOMAIN-SUFFIX,x.ai,🤖 AI 节点
 - DOMAIN-KEYWORD,gemini,🤖 AI 节点
 - GEOIP,CN,DIRECT
-- MATCH,🚀 节点选择
+- MATCH,🚀 节点选择（套餐有效期2027-02-23）
