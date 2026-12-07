@@ -4,7 +4,6 @@
 # 自动选择：url-test，自动用延迟最低的节点
 # 国内直连：GEOIP,CN,DIRECT，微信/抖音等国内流量不走代理
 # 用法：在 Clash Mi / Clash Meta 里添加订阅/远程配置，粘贴订阅链接即可
-# 套餐有效期：2027-02-23
 
 port: 7890
 socks-port: 7891
@@ -659,7 +658,7 @@ proxies:
   skip-cert-verify: true
   udp: true
 proxy-groups:
-- name: 🚀 节点选择（套餐有效期2027-02-23）
+- name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
@@ -867,4 +866,4 @@ rules:
 - DOMAIN-SUFFIX,x.ai,🤖 AI 节点
 - DOMAIN-KEYWORD,gemini,🤖 AI 节点
 - GEOIP,CN,DIRECT
-- MATCH,🚀 节点选择（套餐有效期2027-02-23）
+- MATCH,🚀 节点选择
