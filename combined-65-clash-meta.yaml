@@ -1,10 +1,3 @@
-# Clash Meta (mihomo) 订阅配置
-# 25 个节点：11 vmess + 9 vless (Reality) + 5 hysteria2（已删除 40 个 AnyTLS，2026-12-18）
-# AI 分组：除香港外的 18 个节点（Gemini 不支持香港），台湾家宽优先
-# 自动选择：url-test，每 5 分钟测延迟，自动用延迟最低的节点
-# 国内直连：GEOIP,CN,DIRECT，微信/抖音等国内流量不走代理
-# 用法：在 Clash Meta 里添加订阅/远程配置，粘贴订阅链接即可；添加后可在订阅设置里开启自动更新
-
 port: 7890
 socks-port: 7891
 allow-lan: false
@@ -337,11 +330,308 @@ proxies:
     public-key: sFRyah8EOSGcab8TfIdkq53c5HBSwAVfYQCyvZ0_BG4
     short-id: ''
   client-fingerprint: chrome
+- name: 🇭🇰Hong Kong 01
+  type: anytls
+  server: lnj1b2.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: lnj1b2.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇭🇰Hong Kong 02
+  type: anytls
+  server: axbr4h.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: axbr4h.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇭🇰Hong Kong 03
+  type: anytls
+  server: lnj1b2.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: lnj1b2.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇭🇰Hong Kong 04
+  type: anytls
+  server: axbr4h.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: axbr4h.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇭🇰Hong Kong 05-az
+  type: anytls
+  server: gbdecy.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: gbdecy.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇯🇵Japan 01
+  type: anytls
+  server: yi18i1.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: yi18i1.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇯🇵Japan 02
+  type: anytls
+  server: o5q7ii.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: o5q7ii.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇯🇵Japan 03
+  type: anytls
+  server: yi18i1.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: yi18i1.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇯🇵Japan 04
+  type: anytls
+  server: o5q7ii.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: o5q7ii.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇯🇵Japan 05-az
+  type: anytls
+  server: zirheb.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: zirheb.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇯🇵Japan 06-az
+  type: anytls
+  server: ngemnx.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: ngemnx.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇸🇬Singapore 01
+  type: anytls
+  server: whel4i.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: whel4i.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇸🇬Singapore 02
+  type: anytls
+  server: xkjr06.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: xkjr06.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇸🇬Singapore 03
+  type: anytls
+  server: whel4i.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: whel4i.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇸🇬Singapore 04
+  type: anytls
+  server: xkjr06.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: xkjr06.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇸🇬Singapore 05-az
+  type: anytls
+  server: ol4e6o.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: ol4e6o.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇲🇾Malaysia 01-az
+  type: anytls
+  server: dnjyo6.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: dnjyo6.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇮🇩Indonesia 01-az
+  type: anytls
+  server: szy7so.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: szy7so.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇺🇸United States 01
+  type: anytls
+  server: kn93ha.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: kn93ha.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇺🇸United States 02
+  type: anytls
+  server: qxq9sx.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: qxq9sx.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇺🇸United States 03
+  type: anytls
+  server: kn93ha.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: kn93ha.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇺🇸United States 04
+  type: anytls
+  server: qxq9sx.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: qxq9sx.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇰🇷Korea 01
+  type: anytls
+  server: xomo5y.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: xomo5y.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇰🇷Korea 02
+  type: anytls
+  server: i1iegs.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: i1iegs.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇰🇷Korea 03
+  type: anytls
+  server: xomo5y.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: xomo5y.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇰🇷Korea 04
+  type: anytls
+  server: i1iegs.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: i1iegs.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇰🇷Korea 05-az
+  type: anytls
+  server: v2hf3o.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: v2hf3o.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇰🇷Korea 06-az
+  type: anytls
+  server: o4s8ln.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: o4s8ln.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇩🇪Germany 01
+  type: anytls
+  server: fxv116.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: fxv116.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇩🇪Germany 02
+  type: anytls
+  server: fxv116.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: fxv116.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇬🇧United Kingdom 01
+  type: anytls
+  server: wt4g2i.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: wt4g2i.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇬🇧United Kingdom 02
+  type: anytls
+  server: wt4g2i.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: wt4g2i.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇮🇳India 01
+  type: anytls
+  server: fmnyst.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: fmnyst.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇮🇳India 02
+  type: anytls
+  server: fmnyst.teddycloud.top
+  port: 8443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: fmnyst.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇮🇳India 03-az
+  type: anytls
+  server: f7k8eg.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: f7k8eg.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇮🇳India 04-az
+  type: anytls
+  server: k9qj8c.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: k9qj8c.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
+- name: 🇮🇳India 05-az
+  type: anytls
+  server: o3ig64.teddycloud.top
+  port: 443
+  password: 6b277662-5f34-45cf-be78-6d8f7b7c355e
+  sni: o3ig64.teddycloud.top
+  client-fingerprint: chrome
+  udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
+  - DIRECT
   - 🇭🇰 香港 01
   - 🇭🇰 香港 02
   - 🇭🇰 香港 03
@@ -367,7 +657,43 @@ proxy-groups:
   - 🇯🇵日本·流媒体02
   - 🇸🇬 新加坡-高速01
   - 🇸🇬 新加坡-高速02
-  - DIRECT
+  - 🇭🇰Hong Kong 01
+  - 🇭🇰Hong Kong 02
+  - 🇭🇰Hong Kong 03
+  - 🇭🇰Hong Kong 04
+  - 🇭🇰Hong Kong 05-az
+  - 🇯🇵Japan 01
+  - 🇯🇵Japan 02
+  - 🇯🇵Japan 03
+  - 🇯🇵Japan 04
+  - 🇯🇵Japan 05-az
+  - 🇯🇵Japan 06-az
+  - 🇸🇬Singapore 01
+  - 🇸🇬Singapore 02
+  - 🇸🇬Singapore 03
+  - 🇸🇬Singapore 04
+  - 🇸🇬Singapore 05-az
+  - 🇲🇾Malaysia 01-az
+  - 🇮🇩Indonesia 01-az
+  - 🇺🇸United States 01
+  - 🇺🇸United States 02
+  - 🇺🇸United States 03
+  - 🇺🇸United States 04
+  - 🇰🇷Korea 01
+  - 🇰🇷Korea 02
+  - 🇰🇷Korea 03
+  - 🇰🇷Korea 04
+  - 🇰🇷Korea 05-az
+  - 🇰🇷Korea 06-az
+  - 🇩🇪Germany 01
+  - 🇩🇪Germany 02
+  - 🇬🇧United Kingdom 01
+  - 🇬🇧United Kingdom 02
+  - 🇮🇳India 01
+  - 🇮🇳India 02
+  - 🇮🇳India 03-az
+  - 🇮🇳India 04-az
+  - 🇮🇳India 05-az
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -399,6 +725,43 @@ proxy-groups:
   - 🇯🇵日本·流媒体02
   - 🇸🇬 新加坡-高速01
   - 🇸🇬 新加坡-高速02
+  - 🇭🇰Hong Kong 01
+  - 🇭🇰Hong Kong 02
+  - 🇭🇰Hong Kong 03
+  - 🇭🇰Hong Kong 04
+  - 🇭🇰Hong Kong 05-az
+  - 🇯🇵Japan 01
+  - 🇯🇵Japan 02
+  - 🇯🇵Japan 03
+  - 🇯🇵Japan 04
+  - 🇯🇵Japan 05-az
+  - 🇯🇵Japan 06-az
+  - 🇸🇬Singapore 01
+  - 🇸🇬Singapore 02
+  - 🇸🇬Singapore 03
+  - 🇸🇬Singapore 04
+  - 🇸🇬Singapore 05-az
+  - 🇲🇾Malaysia 01-az
+  - 🇮🇩Indonesia 01-az
+  - 🇺🇸United States 01
+  - 🇺🇸United States 02
+  - 🇺🇸United States 03
+  - 🇺🇸United States 04
+  - 🇰🇷Korea 01
+  - 🇰🇷Korea 02
+  - 🇰🇷Korea 03
+  - 🇰🇷Korea 04
+  - 🇰🇷Korea 05-az
+  - 🇰🇷Korea 06-az
+  - 🇩🇪Germany 01
+  - 🇩🇪Germany 02
+  - 🇬🇧United Kingdom 01
+  - 🇬🇧United Kingdom 02
+  - 🇮🇳India 01
+  - 🇮🇳India 02
+  - 🇮🇳India 03-az
+  - 🇮🇳India 04-az
+  - 🇮🇳India 05-az
 - name: 🤖 AI 节点
   type: select
   proxies:
@@ -420,6 +783,38 @@ proxy-groups:
   - 🇸🇬 新加坡-高速02
   - 🇹🇼 台湾 01
   - 🇹🇼 台湾 02
+  - 🇯🇵Japan 01
+  - 🇯🇵Japan 02
+  - 🇯🇵Japan 03
+  - 🇯🇵Japan 04
+  - 🇯🇵Japan 05-az
+  - 🇯🇵Japan 06-az
+  - 🇸🇬Singapore 01
+  - 🇸🇬Singapore 02
+  - 🇸🇬Singapore 03
+  - 🇸🇬Singapore 04
+  - 🇸🇬Singapore 05-az
+  - 🇲🇾Malaysia 01-az
+  - 🇮🇩Indonesia 01-az
+  - 🇺🇸United States 01
+  - 🇺🇸United States 02
+  - 🇺🇸United States 03
+  - 🇺🇸United States 04
+  - 🇰🇷Korea 01
+  - 🇰🇷Korea 02
+  - 🇰🇷Korea 03
+  - 🇰🇷Korea 04
+  - 🇰🇷Korea 05-az
+  - 🇰🇷Korea 06-az
+  - 🇩🇪Germany 01
+  - 🇩🇪Germany 02
+  - 🇬🇧United Kingdom 01
+  - 🇬🇧United Kingdom 02
+  - 🇮🇳India 01
+  - 🇮🇳India 02
+  - 🇮🇳India 03-az
+  - 🇮🇳India 04-az
+  - 🇮🇳India 05-az
 rules:
 - DOMAIN-SUFFIX,gemini.google.com,🤖 AI 节点
 - DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 节点
